@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SYMATEQ | Precision in Modeling. Reliability in Engineering.</title>
+    <meta name="description" content="MEP engineering and specialized electrical design. SYMATEQ combines advanced BIM modeling with precision drafting.">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                        heading: ['DM Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        navy: {
+                            900: '#0a192f',
+                            800: '#0e3b5f',
+                            700: '#112240',
+                        },
+                        teal: {
+                            500: '#17a1a0',
+                            400: '#20b2aa',
+                        },
+                        slate: {
+                            300: '#a8b2d1',
+                            400: '#8892b0',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        /* Custom Styles for specific background gradients and utilities */
+        .glass-nav {
+            background: rgba(14, 59, 95, 0.95);
+            backdrop-filter: blur(10px);
+        }
+        .hero-gradient {
+            background: linear-gradient(to right, rgba(10, 25, 47, 0.9), rgba(14, 59, 95, 0.8)), url('https://images.unsplash.com/photo-1503387762-592deb58ef4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80') center/cover no-repeat;
+        }
+        .text-gradient {
+            background: linear-gradient(to right, #ffffff, #a8b2d1);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans antialiased selection:bg-teal-500 selection:text-white">
+
+    <nav class="fixed w-full z-50 glass-nav transition-all duration-300 border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0">
+                    <a href="#" class="text-2xl font-heading font-bold text-white tracking-wider">SYMATEQ<span class="text-teal-500">.</span></a>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="text-slate-300 hover:text-teal-500 transition-colors font-medium">Home</a>
+                    <a href="#about" class="text-slate-300 hover:text-teal-500 transition-colors font-medium">About</a>
+                    <a href="#expertise" class="text-slate-300 hover:text-teal-500 transition-colors font-medium">Expertise</a>
+                    <a href="#services" class="text-slate-300 hover:text-teal-500 transition-colors font-medium">Services</a>
+                    <a href="#contact" class="px-5 py-2 rounded-md bg-teal-500 text-white hover:bg-teal-400 transition-colors font-medium">Contact</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero-gradient min-h-screen flex items-center pt-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+            <div class="max-w-3xl">
+                <h1 class="text-5xl md:text-7xl font-heading font-bold text-white leading-tight mb-6">
+                    Precision in Modeling.<br>
+                    <span class="text-teal-500">Reliability in Engineering.</span>
+                </h1>
+                <p class="text-lg md:text-xl text-slate-300 mb-10 leading-relaxed">
+                    MEP engineering and specialized electrical design. SYMATEQ combines advanced BIM technology with exact drafting to engineer the technical foundation of the modern built environment.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#contact" class="inline-flex justify-center items-center px-8 py-4 text-base font-semibold text-white bg-teal-500 rounded-lg hover:bg-teal-400 hover:-translate-y-1 transition-all duration-300 shadow-lg shadow-teal-500/30">
+                        Get Started Today
+                        <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h2 class="text-sm font-bold text-teal-500 uppercase tracking-widest mb-2">About Us</h2>
+                    <h3 class="text-4xl font-heading font-bold text-navy-800 mb-6">Bridging the gap between technology and construction.</h3>
+                    <p class="text-gray-600 mb-6 leading-relaxed text-lg">
+                        SYMATEQ was built on a foundation of absolute technical reliability. We bridge the gap between advanced BIM technology and real-world construction, providing the high-level intelligence and quantitative analysis required for modern US building systems.
+                    </p>
+                    <p class="text-gray-600 leading-relaxed text-lg">
+                        We operate as a dedicated extension of your in-house team, delivering synchronized MEP engineering, elite BIM modeling, and rigorous design-assist solutions tailored for Architects, Professional Engineers, and Contractors.
+                    </p>
+                </div>
+                <div class="bg-gray-100 rounded-2xl p-2 h-96 relative group overflow-hidden shadow-xl">
+                    <img src="https://images.unsplash.com/photo-1504307651254-35680f356f12?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Engineering Team" class="w-full h-full object-cover rounded-xl transition-transform duration-700 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-navy-800/20 rounded-xl"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-sm font-bold text-teal-500 uppercase tracking-widest mb-2">Our Expertise</h2>
+                <h3 class="text-4xl font-heading font-bold text-navy-800 mb-4">Multi-Disciplinary Engineering Solutions</h3>
+                <p class="text-gray-600 text-lg">Advanced electrical design, precise BIM modeling, and comprehensive MEP services for flawless project delivery.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white rounded-xl p-8 shadow-sm hover:shadow-xl transition-shadow border border-gray-100 group">
+                    <div class="w-14 h-14 bg-navy-800/5 rounded-lg flex items-center justify-center mb-6 group-hover:bg-teal-500 transition-colors">
+                        <svg class="w-7 h-7 text-teal-500 group-hover:text-white transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                    </div>
+                    <h4 class="text-xl font-bold text-navy-800 mb-3">Electrical Engineering</h4>
+                    <p class="text-gray-600 leading-relaxed">Rigorous engineering grounded in physics. Comprehensive load calculations, equipment sizing, and exact alignment with NEC compliance and standards.</p>
+                </div>
+
+                <div class="bg-white rounded-xl p-8 shadow-sm hover:shadow-xl transition-shadow border border-gray-100 group">
+                    <div class="w-14 h-14 bg-navy-800/5 rounded-lg flex items-center justify-center mb-6 group-hover:bg-teal-500 transition-colors">
+                        <svg class="w-7 h-7 text-teal-500 group-hover:text-white transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path></svg>
+                    </div>
+                    <h4 class="text-xl font-bold text-navy-800 mb-3">BIM - MEP Modeling</h4>
+                    <p class="text-gray-600 leading-relaxed">High-fidelity Revit BIM models (LOD 300–500) serving as exact digital twins. Navisworks coordination to eliminate on-site clashes completely.</p>
+                </div>
+
+                <div class="bg-white rounded-xl p-8 shadow-sm hover:shadow-xl transition-shadow border border-gray-100 group">
+                    <div class="w-14 h-14 bg-navy-800/5 rounded-lg flex items-center justify-center mb-6 group-hover:bg-teal-500 transition-colors">
+                        <svg class="w-7 h-7 text-teal-500 group-hover:text-white transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path></svg>
+                    </div>
+                    <h4 class="text-xl font-bold text-navy-800 mb-3">Lighting & Photometrics</h4>
+                    <p class="text-gray-600 leading-relaxed">Advanced illumination engineering balancing architectural vision with IESNA and IECC codes. Detailed compliance reports and visual execution.</p>
+                </div>
+
+                 <div class="bg-white rounded-xl p-8 shadow-sm hover:shadow-xl transition-shadow border border-gray-100 group">
+                    <div class="w-14 h-14 bg-navy-800/5 rounded-lg flex items-center justify-center mb-6 group-hover:bg-teal-500 transition-colors">
+                        <svg class="w-7 h-7 text-teal-500 group-hover:text-white transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"></path></svg>
+                    </div>
+                    <h4 class="text-xl font-bold text-navy-800 mb-3">MEP Design Assist</h4>
+                    <p class="text-gray-600 leading-relaxed">Technical support to reduce your team's workload. Working seamlessly alongside Architects and Professional Engineers to ensure execution.</p>
+                </div>
+
+                 <div class="bg-white rounded-xl p-8 shadow-sm hover:shadow-xl transition-shadow border border-gray-100 group">
+                    <div class="w-14 h-14 bg-navy-800/5 rounded-lg flex items-center justify-center mb-6 group-hover:bg-teal-500 transition-colors">
+                        <svg class="w-7 h-7 text-teal-500 group-hover:text-white transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"></path></svg>
+                    </div>
+                    <h4 class="text-xl font-bold text-navy-800 mb-3">On Demand Engineering</h4>
+                    <p class="text-gray-600 leading-relaxed">Flexible engineering staffing tailored to your workflow. From dedicated engineers for full tenders to short-term support for specific deliverables.</p>
+                </div>
+
+                <div class="bg-white rounded-xl p-8 shadow-sm hover:shadow-xl transition-shadow border border-gray-100 group">
+                    <div class="w-14 h-14 bg-navy-800/5 rounded-lg flex items-center justify-center mb-6 group-hover:bg-teal-500 transition-colors">
+                        <svg class="w-7 h-7 text-teal-500 group-hover:text-white transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+                    </div>
+                    <h4 class="text-xl font-bold text-navy-800 mb-3">2D Drafting Services</h4>
+                    <p class="text-gray-600 leading-relaxed">Meticulous, permit-ready 2D CAD drafting sets. White-label deliverables that adopt your exact title blocks and engineering standards.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-white border-t border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h3 class="text-3xl font-heading font-bold text-navy-800 mb-12 text-center">Project Specializations</h3>
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6">
+                <div class="text-center p-6 bg-gray-50 rounded-xl hover:bg-navy-800 hover:text-white transition-colors cursor-pointer border border-gray-200 hover:border-navy-800">
+                    <h5 class="font-semibold">Residential</h5>
+                </div>
+                <div class="text-center p-6 bg-gray-50 rounded-xl hover:bg-navy-800 hover:text-white transition-colors cursor-pointer border border-gray-200 hover:border-navy-800">
+                    <h5 class="font-semibold">Commercial</h5>
+                </div>
+                <div class="text-center p-6 bg-gray-50 rounded-xl hover:bg-navy-800 hover:text-white transition-colors cursor-pointer border border-gray-200 hover:border-navy-800">
+                    <h5 class="font-semibold">Restaurants</h5>
+                </div>
+                <div class="text-center p-6 bg-gray-50 rounded-xl hover:bg-navy-800 hover:text-white transition-colors cursor-pointer border border-gray-200 hover:border-navy-800">
+                    <h5 class="font-semibold">Com. Kitchens</h5>
+                </div>
+                <div class="text-center p-6 bg-gray-50 rounded-xl hover:bg-navy-800 hover:text-white transition-colors cursor-pointer border border-gray-200 hover:border-navy-800">
+                    <h5 class="font-semibold">Office Spaces</h5>
+                </div>
+                <div class="text-center p-6 bg-gray-50 rounded-xl hover:bg-navy-800 hover:text-white transition-colors cursor-pointer border border-gray-200 hover:border-navy-800">
+                    <h5 class="font-semibold">Dental & Medical</h5>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-navy-900 relative overflow-hidden">
+        <div class="absolute top-0 right-0 -mr-20 -mt-20 w-64 h-64 rounded-full bg-teal-500/10 blur-3xl"></div>
+        <div class="absolute bottom-0 left-0 -ml-20 -mb-20 w-80 h-80 rounded-full bg-teal-500/10 blur-3xl"></div>
+        
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+            <h2 class="text-4xl md:text-5xl font-heading font-bold text-white mb-6">Ready to Synchronize Your Next Project?</h2>
+            <p class="text-xl text-slate-300 mb-10">Partner with our MEP experts to ensure precision modeling and seamless US code compliance from day one.</p>
+            <a href="#contact" class="inline-flex justify-center items-center px-8 py-4 text-base font-semibold text-navy-900 bg-white rounded-lg hover:bg-gray-100 transition-colors">
+                Contact Our Team
+            </a>
+        </div>
+    </section>
+
+    <footer class="bg-gray-50 border-t border-gray-200 pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <div class="col-span-1 md:col-span-2">
+                    <a href="#" class="text-2xl font-heading font-bold text-navy-800 tracking-wider mb-4 inline-block">SYMATEQ<span class="text-teal-500">.</span></a>
+                    <p class="text-gray-600 mb-6 max-w-sm">Precision in Modeling. Reliability in Engineering. Strengthening engineering capacity through digital excellence.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-teal-500 transition-colors">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-bold text-navy-800 mb-4 uppercase text-sm tracking-wider">Services</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-gray-600 hover:text-teal-500 transition-colors">Electrical Engineering</a></li>
+                        <li><a href="#" class="text-gray-600 hover:text-teal-500 transition-colors">BIM Modeling</a></li>
+                        <li><a href="#" class="text-gray-600 hover:text-teal-500 transition-colors">Lighting & Photometrics</a></li>
+                        <li><a href="#" class="text-gray-600 hover:text-teal-500 transition-colors">MEP Design Assist</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-navy-800 mb-4 uppercase text-sm tracking-wider">Company</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#about" class="text-gray-600 hover:text-teal-500 transition-colors">About Us</a></li>
+                        <li><a href="#expertise" class="text-gray-600 hover:text-teal-500 transition-colors">Portfolio</a></li>
+                        <li><a href="#contact" class="text-gray-600 hover:text-teal-500 transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-200 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-500 text-sm">© 2026 SYMATEQ. All rights reserved.</p>
+                <div class="flex space-x-6 mt-4 md:mt-0 text-sm">
+                    <a href="#" class="text-gray-500 hover:text-teal-500 transition-colors">Privacy Policy</a>
+                    <a href="#" class="text-gray-500 hover:text-teal-500 transition-colors">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
